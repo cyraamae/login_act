@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    background-color: #ff7f37;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.signup-box{
+    height: 515px;
+    width: 300px;
+    background-color: white;
+    border-radius: 5%;
+    border-color: black;
+}
+
+.login-box{
+    height: 350px;
+    width: 290px;
+    background-color: white;
+    border-radius: 5%;
+    border-color: black;
+
+}
+
+.login-box h2, .signup-box h2{
+    font-size: 22px;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+input[type=text], input[type=password]{
+    width: 90%;
+    padding: 9px 18px;
+    margin: 8px;
+    display: inline-block;
+    border: 2px solid #ff7f37;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+label[for=password], label[for=username], label[for=name], label[for=confirm]{
+    font-size: 13px;
+    margin-left: 8px;
+    font-weight: bold;
+}
+
+label[for=remember], .forgot{
+    font-size: 12px;
+    display: inline-block;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+input[type=checkbox]{
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+.forgot{
+    color: #ff7f37;
+    font-weight: bold;
+    margin-left: 58px;
+}
+
+.forgot:hover, .up:hover, .in:hover{
+    color:  #e76b2d;
+}
+
+button{
+    width: 90%;
+    padding: 9px 18px;
+    margin: 8px;
+    margin-top: 8px;
+    display: inline-block;
+    border: 2px solid #ff7f37;
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color: #ff7f37;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+button:active{
+    transform: scale(0.95);
+    background-color:  #e76b2d;
+}
+
+.login-box p, .up, .signup-box p, .in{
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+}
+
+.login-box p, .signup-box p{
+    margin-top: 5px;
+}
+
+.up, .in{
+    color: #ff7f37;
+    font-weight: bold;
+}
+
+.warning, .conWarning{
+    color: red;
+    font-size: 12px;
+    display: block;
+    margin-left: 10px;
+
+}
+
+
+.instruct{
+    font-size: 9px;
+    margin-left: 10px;
+    margin-right: 11px;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+
